@@ -27,5 +27,10 @@
 #define LOG_TAILLE_LIGNE     64U
 #define LOG_NB_LIGNES        10U
 
+// Tâche carte SD
+#define PRIO_SD              16U
+#define PILE_SD              512U
+#define SD_NB_MESSAGES       50U
+
 #endif
 

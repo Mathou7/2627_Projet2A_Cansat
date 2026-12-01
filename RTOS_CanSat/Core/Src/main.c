@@ -28,6 +28,7 @@
 #include "moteur.h"
 #include "task_batterie.h"
 #include "task_log.h"
+#include "task_sd.h"
 
 /* USER CODE END Includes */
 
@@ -163,6 +164,7 @@ int main(void)
   /* add threads, ... */
 
   TaskLog_Init();
+  TaskSD_Init();
   TaskBatterie_Init();
 
   /* USER CODE END RTOS_THREADS */
