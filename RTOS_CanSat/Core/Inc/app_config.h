@@ -8,4 +8,18 @@
 #define SERVO_LIBERE_US      2000U    // position libérée
 #define DELAI_EJECTION_MS    30000U   // délai entre la mise sous tension et l'éjection
 
+// Mesure batterie (ADC1_IN2, PA1)
+// Pont diviseur (R13/R13+R12)
+// LiPo 2S : 8,4 V chargée -> 2,69 V sur PA1 (brut ≈ 3333).
+#define BAT_R_HAUT_KOHM      100U     // R12
+#define BAT_R_BAS_KOHM       47U      // R13
+#define VREF_MV              3300U    // tension de référence de l'ADC
+#define ADC_MAX              4095U    // ADC sur 12 bits
+#define PERIODE_BATTERIE_MS  1000U
+
+// Tâches (priorités et tailles de pile)
+#define PRIO_BATTERIE        24U
+#define PILE_BATTERIE        512U
+
 #endif
+
