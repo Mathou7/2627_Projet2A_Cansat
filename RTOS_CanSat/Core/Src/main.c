@@ -27,6 +27,7 @@
 #include "task.h"
 #include "moteur.h"
 #include "task_batterie.h"
+#include "task_log.h"
 
 /* USER CODE END Includes */
 
@@ -161,6 +162,7 @@ int main(void)
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
 
+  TaskLog_Init();
   TaskBatterie_Init();
 
   /* USER CODE END RTOS_THREADS */
@@ -564,7 +566,7 @@ void StartHeartbeatTask(void *argument)
   for(;;)
   {
 	  HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
-	  printf("Heartbeat %lu\r\n", (unsigned long)n++);
+	  Log_Printf("Heartbeat %lu\r\n", (unsigned long)n++);
 	  vTaskDelayUntil(&xLastWake, pdMS_TO_TICKS(500));
   }
   /* USER CODE END 5 */

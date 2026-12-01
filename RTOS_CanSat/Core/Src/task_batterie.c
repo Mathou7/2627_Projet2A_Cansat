@@ -4,6 +4,7 @@
 #include "task.h"
 #include "app_config.h"
 #include "task_batterie.h"
+#include "task_log.h"
 
 extern ADC_HandleTypeDef hadc1;
 
@@ -41,7 +42,7 @@ static void T_Batterie(void *argument)
         vTaskDelayUntil(&xLastWake, pdMS_TO_TICKS(PERIODE_BATTERIE_MS));
 
         uint32_t mV = Batterie_BrutVersMv(Batterie_LireBrut());
-        printf("Batterie : %lu.%02lu V\r\n", (unsigned long)(mV / 1000), (unsigned long)((mV % 1000) / 10));
+        Log_Printf("Batterie : %lu.%02lu V\r\n", (unsigned long)(mV / 1000), (unsigned long)((mV % 1000) / 10));
     }
 }
 

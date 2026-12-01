@@ -21,5 +21,11 @@
 #define PRIO_BATTERIE        24U
 #define PILE_BATTERIE        512U
 
+// Tâche gardienne de l'UART (log)
+#define PRIO_LOG             12U
+#define PILE_LOG             256U
+#define LOG_TAILLE_LIGNE     64U
+#define LOG_NB_LIGNES        10U
+
 #endif
 
