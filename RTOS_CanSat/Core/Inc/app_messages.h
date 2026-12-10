@@ -12,7 +12,8 @@ typedef struct {
         struct {
             int16_t acc[3];
             int16_t gyr[3];
-            int32_t pression;
+            int32_t pression; // Pa
+            int16_t temp_centi; // Centième de degré
         } mesure;
         struct {
             uint32_t tension_mV;

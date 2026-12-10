@@ -19,6 +19,7 @@
 
 // Capteurs (I2C2, BNO055)
 #define PERIODE_CAPTEURS_MS  10U      // 100 Hz
+#define DIVISEUR_BARO        5U       // baro lu 1 tour sur 5 (20 Hz)
 
 // Log (tâche gardienne de l'UART)
 #define LOG_TAILLE_LIGNE     64U      // caractères par ligne
