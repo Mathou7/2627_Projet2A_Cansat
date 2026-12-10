@@ -29,6 +29,7 @@
 #include "task_batterie.h"
 #include "task_log.h"
 #include "task_sd.h"
+#include "task_capteurs.h"
 
 /* USER CODE END Includes */
 
@@ -166,6 +167,7 @@ int main(void)
   TaskLog_Init();
   TaskSD_Init();
   TaskBatterie_Init();
+  TaskCapteurs_Init();
 
   /* USER CODE END RTOS_THREADS */
 
