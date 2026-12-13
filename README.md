@@ -42,3 +42,39 @@ Projet Cansat de 2A
 
 <img width="471" height="438" alt="image" src="https://github.com/user-attachments/assets/b827d19e-fbf3-4b9a-b1de-5d058783cfbd" />
 
+## Partie mécanique
+ 
+### 1. Objectif et contraintes
+ 
+Concevoir l'ossature interne imprimable en 3D du CanSat, au gabarit d'une canette de 33 cl.
+
+Les pièces sont générées sur Onshape
+
+### 2. Historique de conception
+ 
+| Étape | Travail réalisé | Décision |
+|---|---|---|
+| 1 | Tube cylindrique de Ø66 mm, paroi de 1,5 mm, deux bouchons, trois plateaux sur quatre tiges M3 | |
+| 2 | Nid d'abeille découpé dans la paroi du tube cylindrique (144 hexagones, 8 rangées) | Validé comme principe : côtés verticaux pour créer des piliers |
+| 3 | **Passage à une section hexagonale** (Ø64 mm sommet à sommet), faces planes, bouchons et plateaux hexagonaux | Faces droites : plus simple à imprimer et à modifier |
+| 4 | Respect de la fiche de conception : hexagones de 10,2 mm (plat à plat), nervures de 1,8 mm, anneaux pleins de 10 mm en haut et en bas, rails intérieurs | Motif calculé pour remplir exactement la hauteur utile (9 rangées) |
+| 5 | Plateforme unique à z = 40 mm avec trou central de Ø5 mm, bouchon haut sans fentes | Sépare le système de largage (en bas) du reste |
+| 6 | Suppression du nid d'abeille (grandes ouvertures rectangulaires entre les arêtes), des tiges M3 et de tous les petits trous de vis | Structure simplifiée ; bouchons et plateforme collés |
+| 7 | Triangles de coin à 120° épousant exactement les faces, avec empreintes correspondantes sur les bouchons et la plateforme | Mise en place sans rotation possible |
+| 8 | **Reprise du modèle `assemblage_hexagone_v3.stl`** (relevé des cotes dans le maillage) : correction des 4 triangles de coin, dont l'angle était de 139° au lieu de 120° | v4 |
+| 9 | Triangles ramenés à 4 mm de côté (largeur du pilier, ils ne dépassent plus sur les faces ouvertes), deux triangles opposés raccourcis de 36 mm en partant du bas | v5 |
+| 10 | Abandon de la forme hexagonale pour une **Structure interne cylindrique** de Ø55 mm (version en cours) | v1 cylindre |
+
+### 4. Version cylindrique (v1 Prototype, en cours)
+ 
+| Élément | Valeur |
+|---|---|
+| Diamètre extérieur / intérieur | 55 mm / 49 mm (paroi de 3 mm) |
+| Hauteur | 138 mm |
+| Fond | plein, 4 mm (z = 0 → 4) |
+| Dessus | ouvert |
+| Fente | 1/3 du périmètre (120°) retiré sur toute la hauteur, au-dessus du fond |
+| Cales | 3 cales courbes de 40 mm de haut (z = 4 → 44), 1,5 mm d'épaisseur, 10 mm de large, collées contre la paroi intérieure et épousant sa courbure : une contre chaque bord de la fente, une à l'opposé |
+| Volume | environ 33 cl |
+
+<img width="389" height="767" alt="screen_cansat1" src="https://github.com/user-attachments/assets/2f08320c-c157-41e9-b2bf-45535806b9e2" />
